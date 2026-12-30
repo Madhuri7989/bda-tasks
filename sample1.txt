@@ -1,0 +1,3 @@
+Hello Hadoop
+Welcome to HDFS
+This is my first Hadoop program
